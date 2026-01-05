@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Superendividamento | Solluta</title>
+    <meta name="description" content="Calcule seu plano de pagamento de dívidas conforme a Lei 14.181/2021. Descubra sua parcela máxima (30% da renda) e renegocie suas dívidas." />
+    <meta name="author" content="Solluta" />
+    <meta name="keywords" content="superendividamento, lei 14181, renegociação de dívidas, plano de pagamento, calculadora de dívidas" />
+
+    <meta property="og:title" content="Calculadora de Superendividamento | Solluta" />
+    <meta property="og:description" content="Calcule seu plano de pagamento de dívidas conforme a Lei 14.181/2021. Descubra sua parcela máxima e renegocie suas dívidas." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Calculadora de Superendividamento | Solluta" />
+    <meta name="twitter:description" content="Calcule seu plano de pagamento de dívidas conforme a Lei 14.181/2021." />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <link rel="canonical" href="https://solluta.com.br/calculadora" />
+  </head>
+
+  <body>
+    <script>
+      // Detecta o modo escuro do sistema e aplica a classe 'dark' automaticamente
+      // Respeita a preferência salva no localStorage
+      (function() {
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        
+        if (savedTheme === 'dark' || (savedTheme !== 'light' && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

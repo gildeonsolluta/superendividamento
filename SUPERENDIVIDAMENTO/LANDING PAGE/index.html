@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Superendividamento - Solluta | Lei 14.181</title>
+    <meta name="description" content="Livre-se das dívidas impagáveis com a Lei do Superendividamento 14.181. A Solluta renegocia todas as suas dívidas em um só lugar, legalmente. Preserve seu mínimo existencial." />
+    <meta name="author" content="Solluta" />
+    <meta name="keywords" content="superendividamento, lei 14181, renegociação de dívidas, mínimo existencial, solluta, dívidas impagáveis" />
+
+    <meta property="og:title" content="Superendividamento - Solluta | Livre-se das Dívidas" />
+    <meta property="og:description" content="A Lei do Superendividamento é a solução para suas dívidas. Renegocie tudo em um só lugar com a Solluta." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  </head>
+
+  <body>
+    <script>
+      // Detecta o modo escuro do sistema e aplica a classe 'dark' automaticamente
+      // Respeita a preferência salva no localStorage
+      (function() {
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        
+        if (savedTheme === 'dark' || (savedTheme !== 'light' && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

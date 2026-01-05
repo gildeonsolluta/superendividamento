@@ -1,0 +1,4 @@
+project_id = "gyyqtwlztysjmqknrwyk"
+
+[functions.save-lead]
+verify_jwt = false

@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 212 50% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 212 50% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 212 50% 15%;
+
+    --primary: 212 55% 25%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 30% 94%;
+    --secondary-foreground: 212 50% 20%;
+
+    --muted: 210 25% 92%;
+    --muted-foreground: 212 20% 45%;
+
+    --accent: 212 45% 35%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 70% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 212 25% 85%;
+    --input: 212 25% 88%;
+    --ring: 212 55% 25%;
+
+    --radius: 0.75rem;
+
+    --silver: 210 15% 70%;
+    --silver-light: 210 20% 85%;
+    --navy: 212 55% 25%;
+    --navy-dark: 212 60% 18%;
+  }
+
+  .dark {
+    --background: 212 55% 8%;
+    --foreground: 210 30% 92%;
+
+    --card: 212 50% 12%;
+    --card-foreground: 210 30% 92%;
+
+    --popover: 212 50% 12%;
+    --popover-foreground: 210 30% 92%;
+
+    --primary: 210 40% 75%;
+    --primary-foreground: 212 55% 12%;
+
+    --secondary: 212 45% 18%;
+    --secondary-foreground: 210 30% 90%;
+
+    --muted: 212 40% 16%;
+    --muted-foreground: 210 20% 60%;
+
+    --accent: 210 35% 55%;
+    --accent-foreground: 212 55% 10%;
+
+    --destructive: 0 62% 55%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 60% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 85% 55%;
+    --warning-foreground: 0 0% 10%;
+
+    --border: 212 40% 22%;
+    --input: 212 40% 20%;
+    --ring: 210 40% 75%;
+
+    --silver: 210 15% 55%;
+    --silver-light: 210 20% 40%;
+    --navy: 212 55% 35%;
+    --navy-dark: 212 60% 25%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

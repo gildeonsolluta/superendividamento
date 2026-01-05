@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Navy and Silver theme based on Solluta logo */
+    --background: 210 25% 97%;
+    --foreground: 215 50% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 50% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 50% 15%;
+
+    /* Deep Navy Blue - Primary from logo */
+    --primary: 215 55% 25%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Silver/Steel Blue - Secondary from logo */
+    --secondary: 210 30% 88%;
+    --secondary-foreground: 215 50% 20%;
+
+    --muted: 210 25% 94%;
+    --muted-foreground: 215 20% 46%;
+
+    /* Accent - Lighter navy */
+    --accent: 210 45% 35%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Success green for positive results */
+    --success: 142 71% 40%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning amber for deságio */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 214 32% 85%;
+    --input: 214 32% 91%;
+    --ring: 215 55% 25%;
+
+    --radius: 0.75rem;
+
+    /* Custom gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(215 55% 25%) 0%, hsl(210 45% 35%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 25% 97%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(215 55% 20%) 0%, hsl(210 45% 30%) 50%, hsl(215 50% 25%) 100%);
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(215 55% 25% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(215 55% 25% / 0.1), 0 2px 4px -2px hsl(215 55% 25% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(215 55% 25% / 0.1), 0 4px 6px -4px hsl(215 55% 25% / 0.1);
+    --shadow-xl: 0 20px 25px -5px hsl(215 55% 25% / 0.1), 0 8px 10px -6px hsl(215 55% 25% / 0.1);
+    --shadow-glow: 0 0 30px hsl(215 55% 25% / 0.2);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Background com tom azulado escuro */
+    --background: 213 50% 15%;
+    --foreground: 0 0% 95%;
+
+    /* Cards com tom azulado escuro */
+    --card: 213 50% 18%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 213 50% 18%;
+    --popover-foreground: 0 0% 95%;
+
+    /* Cores primárias mantêm identidade da marca */
+    --primary: 210 60% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 40% 35%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted com tom azulado */
+    --muted: 213 40% 22%;
+    --muted-foreground: 0 0% 80%;
+
+    --accent: 210 50% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    /* Borders e inputs com tom azulado */
+    --border: 213 40% 28%;
+    --input: 213 45% 20%;
+    --ring: 210 60% 60%;
+
+    --sidebar-background: 213 50% 18%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 40% 22%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 213 40% 28%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .card-elevated {
+    @apply bg-card rounded-xl shadow-lg border border-border/50;
+    background: var(--gradient-card);
+  }
+  
+  .dark .card-elevated {
+    background: hsl(var(--card));
+    border-color: hsl(var(--border));
+  }
+
+  .input-styled {
+    @apply w-full px-4 py-3 bg-background dark:bg-[hsl(213_45%_20%)] border border-input dark:border-[hsl(213_40%_28%)] rounded-lg 
+           transition-all duration-200 ease-out
+           focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent
+           placeholder:text-muted-foreground dark:placeholder:text-muted-foreground/70
+           text-foreground dark:text-foreground;
+  }
+
+  .btn-primary {
+    @apply w-full py-4 px-6 rounded-lg font-semibold text-primary-foreground
+           transition-all duration-200 ease-out
+           hover:opacity-90 hover:shadow-lg
+           active:scale-[0.98]
+           disabled:opacity-50 disabled:cursor-not-allowed;
+    background: var(--gradient-primary);
+    box-shadow: var(--shadow-md);
+  }
+
+  .result-card {
+    @apply p-4 rounded-lg border;
+  }
+
+  .result-card-success {
+    @apply result-card bg-success/10 border-success/30;
+  }
+
+  .result-card-warning {
+    @apply result-card bg-warning/10 border-warning/30;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.4s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out forwards;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
