@@ -21,10 +21,10 @@ const HeroSection = () => {
       {/* Geometric pattern */}
       <div className="absolute inset-0 pattern-dots opacity-40" />
 
-      {/* Floating shapes */}
+      {/* Floating shapes - Enhanced */}
       <div className="absolute top-20 right-10 w-72 h-72 bg-accent/10 rounded-full blur-3xl animate-float" />
       <div className="absolute bottom-20 left-10 w-96 h-96 bg-secondary/20 rounded-full blur-3xl animate-float-slow" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl animate-pulse-soft" />
 
       {/* Decorative compass lines */}
       <div className="absolute top-0 left-1/2 w-px h-32 bg-gradient-to-b from-transparent via-secondary/30 to-transparent" />
@@ -81,10 +81,10 @@ const HeroSection = () => {
                 <Button 
                   variant="hero" 
                   onClick={scrollToContact}
-                  className="group"
+                  className="group shadow-lg hover:shadow-xl transition-all duration-300"
                 >
                   Quero Limpar Meu Nome
-                  <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+                  <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
                 </Button>
               </div>
             </div>
@@ -108,10 +108,10 @@ const HeroSection = () => {
                 </div>
 
                 {/* Floating badge */}
-                <div className="absolute -bottom-4 -right-4 glass-card rounded-2xl px-4 py-3 shadow-lg">
+                <div className="absolute -bottom-4 -right-4 glass-card rounded-2xl px-4 py-3 shadow-lg hover:shadow-xl transition-all duration-300 animate-scale-in" style={{ animationDelay: "0.6s" }}>
                   <div className="flex items-center gap-2">
                     <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
-                    <span className="text-sm font-semibold text-foreground">500+ clientes atendidos</span>
+                    <span className="text-sm font-semibold text-foreground">1500+ clientes atendidos</span>
                   </div>
                 </div>
               </div>

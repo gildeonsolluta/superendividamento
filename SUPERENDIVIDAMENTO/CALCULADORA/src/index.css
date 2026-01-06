@@ -16,19 +16,19 @@
     --popover: 0 0% 100%;
     --popover-foreground: 215 50% 15%;
 
-    /* Deep Navy Blue - Primary from logo */
-    --primary: 215 55% 25%;
+    /* Deep Navy Blue - Primary from logo - Enhanced */
+    --primary: 215 57% 24%;
     --primary-foreground: 210 40% 98%;
 
-    /* Silver/Steel Blue - Secondary from logo */
-    --secondary: 210 30% 88%;
-    --secondary-foreground: 215 50% 20%;
+    /* Silver/Steel Blue - Secondary from logo - Enhanced */
+    --secondary: 210 30% 90%;
+    --secondary-foreground: 215 50% 18%;
 
-    --muted: 210 25% 94%;
-    --muted-foreground: 215 20% 46%;
+    --muted: 210 25% 95%;
+    --muted-foreground: 215 25% 42%;
 
-    /* Accent - Lighter navy */
-    --accent: 210 45% 35%;
+    /* Accent - Lighter navy - Enhanced */
+    --accent: 210 47% 33%;
     --accent-foreground: 210 40% 98%;
 
     --destructive: 0 72% 51%;
@@ -72,28 +72,28 @@
 
   .dark {
     /* Background com tom azulado escuro */
-    --background: 213 50% 15%;
-    --foreground: 0 0% 95%;
+    --background: 213 50% 12%;
+    --foreground: 0 0% 96%;
 
     /* Cards com tom azulado escuro */
-    --card: 213 50% 18%;
-    --card-foreground: 0 0% 95%;
+    --card: 213 50% 16%;
+    --card-foreground: 0 0% 96%;
 
-    --popover: 213 50% 18%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 213 50% 16%;
+    --popover-foreground: 0 0% 96%;
 
     /* Cores primárias mantêm identidade da marca */
-    --primary: 210 60% 60%;
+    --primary: 210 62% 62%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 215 40% 35%;
+    --secondary: 215 42% 38%;
     --secondary-foreground: 0 0% 98%;
 
     /* Muted com tom azulado */
-    --muted: 213 40% 22%;
-    --muted-foreground: 0 0% 80%;
+    --muted: 213 40% 24%;
+    --muted-foreground: 0 0% 82%;
 
-    --accent: 210 50% 50%;
+    --accent: 210 52% 52%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
@@ -176,15 +176,28 @@
 
 @layer utilities {
   .animate-fade-in {
-    animation: fadeIn 0.5s ease-out forwards;
+    animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .animate-slide-up {
-    animation: slideUp 0.4s ease-out forwards;
+    animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .animate-scale-in {
-    animation: scaleIn 0.3s ease-out forwards;
+    animation: scaleIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-float {
+    animation: float 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
   }
 }
 
@@ -211,7 +224,7 @@
 @keyframes scaleIn {
   from {
     opacity: 0;
-    transform: scale(0.95);
+    transform: scale(0.96);
   }
   to {
     opacity: 1;

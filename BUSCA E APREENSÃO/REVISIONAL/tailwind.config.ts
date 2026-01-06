@@ -17,8 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        display: ['Montserrat', 'system-ui', 'sans-serif'],
+        display: ["var(--font-display)", "Sora", "sans-serif"],
+        body: ["var(--font-body)", "Inter", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",

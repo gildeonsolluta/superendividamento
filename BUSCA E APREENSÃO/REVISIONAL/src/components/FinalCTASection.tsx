@@ -36,7 +36,7 @@ export const FinalCTASection = () => {
             <div className="flex items-center gap-3">
               <Users className="w-8 h-8 opacity-80" />
               <div className="text-left">
-                <div className="text-2xl font-bold">+5.000</div>
+                <div className="text-2xl font-bold">1000+</div>
                 <div className="text-sm opacity-80">Clientes atendidos</div>
               </div>
             </div>
@@ -62,10 +62,6 @@ export const FinalCTASection = () => {
               </a>
             </Button>
           </div>
-
-          <p className="text-sm opacity-70">
-            Atendimento disponível 24h para casos urgentes
-          </p>
         </div>
       </div>
     </section>

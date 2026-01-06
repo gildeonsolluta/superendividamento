@@ -16,13 +16,13 @@ export const HeroSection = () => {
           {/* Left Content */}
           <div className="space-y-6 text-center lg:text-left order-2 lg:order-1">
             {/* Alert Badge */}
-            <div className="inline-flex items-center gap-2 bg-destructive/10 text-destructive px-4 py-2 rounded-full text-sm font-semibold animate-pulse">
+            <div className="inline-flex items-center gap-2 bg-accent/20 dark:bg-accent/30 text-accent border border-accent/40 dark:border-accent/50 px-4 py-2 rounded-full text-sm font-semibold animate-pulse shadow-sm">
               <AlertTriangle className="w-4 h-4" />
               ALERTA MÁXIMO
             </div>
 
             {/* Main Headline */}
-            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black text-primary leading-tight animate-slide-up">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-black text-foreground leading-tight animate-slide-up">
               Seu Carro ou Moto Corre Risco?{" "}
               <span className="text-accent">
                 Bloqueie a Busca e Apreensão HOJE!
@@ -30,7 +30,7 @@ export const HeroSection = () => {
             </h1>
 
             {/* Subheadline */}
-            <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed animate-slide-up animation-delay-100">
+            <p className="text-lg sm:text-xl text-foreground/90 dark:text-foreground/95 leading-relaxed animate-slide-up animation-delay-100">
               Se o atraso das parcelas virou uma ameaça, você precisa de uma{" "}
               <strong className="text-foreground">ação imediata</strong>. A Solluta revisa os
               juros abusivos do seu financiamento e impede legalmente que você
@@ -38,9 +38,9 @@ export const HeroSection = () => {
             </p>
 
             {/* Urgency Box */}
-            <div className="bg-secondary text-secondary-foreground p-5 rounded-2xl animate-slide-up animation-delay-200">
+            <div className="bg-accent/15 dark:bg-accent/20 border border-accent/30 dark:border-accent/40 text-foreground p-5 rounded-2xl animate-slide-up animation-delay-200">
               <p className="font-semibold text-base sm:text-lg flex items-center justify-center lg:justify-start gap-3">
-                <Shield className="w-6 h-6 flex-shrink-0" />
+                <Shield className="w-6 h-6 flex-shrink-0 text-accent" />
                 O tempo é seu maior inimigo. Aja agora para proteger seu bem e
                 sua família.
               </p>
@@ -48,11 +48,11 @@ export const HeroSection = () => {
 
             {/* Trust Indicators */}
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-6 pt-4 animate-slide-up animation-delay-300">
-              <div className="flex items-center gap-2 text-muted-foreground">
+              <div className="flex items-center gap-2 text-foreground/85 dark:text-foreground/90">
                 <Car className="w-5 h-5 text-accent" />
-                <span className="text-sm font-medium">+5.000 veículos protegidos</span>
+                <span className="text-sm font-medium">1000+ veículos protegidos</span>
               </div>
-              <div className="flex items-center gap-2 text-muted-foreground">
+              <div className="flex items-center gap-2 text-foreground/85 dark:text-foreground/90">
                 <Shield className="w-5 h-5 text-accent" />
                 <span className="text-sm font-medium">98% de sucesso</span>
               </div>
@@ -64,12 +64,12 @@ export const HeroSection = () => {
           <div className="order-1 lg:order-2 animate-slide-up animation-delay-200">
             <div className="bg-card rounded-3xl p-6 sm:p-8 shadow-float border border-border/50">
               <div className="text-center mb-6">
-                <h2 className="font-display text-xl sm:text-2xl font-bold text-primary mb-2">
+                <h2 className="font-display text-xl sm:text-2xl font-bold text-foreground mb-2">
                   Saiba Se Seus Juros São Abusivos
                 </h2>
-                <p className="text-muted-foreground text-sm sm:text-base">
+                <p className="text-foreground/80 dark:text-foreground/90 text-sm sm:text-base">
                   Preencha o formulário para acessar a{" "}
-                  <strong>Calculadora de Revisão de Juros</strong>. É rápido,
+                  <strong className="text-foreground">Calculadora de Revisão de Juros</strong>. É rápido,
                   sigiloso e o primeiro passo para garantir a permanência do seu
                   veículo.
                 </p>

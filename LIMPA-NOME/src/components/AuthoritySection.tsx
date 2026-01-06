@@ -20,7 +20,7 @@ const AuthoritySection = () => {
   ];
 
   const stats = [
-    { number: "500+", label: "Clientes Atendidos" },
+    { number: "1500+", label: "Clientes Atendidos" },
     { number: "93%", label: "Taxa de Sucesso" },
     { number: "48h", label: "Tempo de Resposta" },
   ];

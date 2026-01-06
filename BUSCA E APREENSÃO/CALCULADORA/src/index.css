@@ -17,16 +17,16 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 212 50% 15%;
 
-    --primary: 212 55% 25%;
+    --primary: 212 57% 24%;
     --primary-foreground: 210 40% 98%;
 
-    --secondary: 210 30% 94%;
-    --secondary-foreground: 212 50% 20%;
+    --secondary: 210 30% 95%;
+    --secondary-foreground: 212 50% 18%;
 
-    --muted: 210 25% 92%;
-    --muted-foreground: 212 20% 45%;
+    --muted: 210 25% 94%;
+    --muted-foreground: 212 25% 40%;
 
-    --accent: 212 45% 35%;
+    --accent: 212 47% 33%;
     --accent-foreground: 210 40% 98%;
 
     --destructive: 0 72% 51%;
@@ -51,26 +51,26 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 212 55% 8%;
-    --foreground: 210 30% 92%;
+    --background: 212 55% 9%;
+    --foreground: 210 25% 94%;
 
-    --card: 212 50% 12%;
-    --card-foreground: 210 30% 92%;
+    --card: 212 50% 13%;
+    --card-foreground: 210 25% 94%;
 
-    --popover: 212 50% 12%;
-    --popover-foreground: 210 30% 92%;
+    --popover: 212 50% 13%;
+    --popover-foreground: 210 25% 94%;
 
-    --primary: 210 40% 75%;
-    --primary-foreground: 212 55% 12%;
+    --primary: 210 42% 72%;
+    --primary-foreground: 212 55% 10%;
 
-    --secondary: 212 45% 18%;
-    --secondary-foreground: 210 30% 90%;
+    --secondary: 212 45% 20%;
+    --secondary-foreground: 210 25% 92%;
 
-    --muted: 212 40% 16%;
-    --muted-foreground: 210 20% 60%;
+    --muted: 212 40% 18%;
+    --muted-foreground: 210 20% 65%;
 
-    --accent: 210 35% 55%;
-    --accent-foreground: 212 55% 10%;
+    --accent: 210 38% 58%;
+    --accent-foreground: 212 55% 8%;
 
     --destructive: 0 62% 55%;
     --destructive-foreground: 210 40% 98%;
@@ -97,7 +97,97 @@ All colors MUST be HSL.
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card-elevated {
+    @apply bg-card rounded-xl shadow-lg border border-border/50;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .card-elevated:hover {
+    @apply shadow-xl;
+    transform: translateY(-2px);
+  }
+
+  .input-styled {
+    @apply w-full px-4 py-3 bg-background border border-input rounded-lg 
+           transition-all duration-200 ease-out
+           focus:outline-none focus:ring-2 focus:ring-ring focus:border-transparent
+           placeholder:text-muted-foreground text-foreground;
+  }
+
+  .btn-primary {
+    @apply w-full py-4 px-6 rounded-lg font-semibold text-primary-foreground
+           transition-all duration-200 ease-out
+           hover:opacity-90 hover:shadow-lg
+           active:scale-[0.98]
+           disabled:opacity-50 disabled:cursor-not-allowed;
+    box-shadow: 0 4px 6px -1px hsl(212 57% 24% / 0.1);
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-float {
+    animation: float 6s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-8px);
+    }
   }
 }

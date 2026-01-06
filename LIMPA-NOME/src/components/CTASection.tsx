@@ -27,19 +27,8 @@ const CTASection = () => {
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-4 py-2 mb-8">
-            <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
-            </span>
-            <span className="text-primary-foreground/90 text-sm font-medium">
-              Vagas Limitadas para Atendimento Esta Semana
-            </span>
-          </div>
-
           {/* Headline */}
-          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground mb-6 leading-tight">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
             Chega de Restrições.{" "}
             <span className="text-accent">
               Tome o Controle
@@ -48,8 +37,8 @@ const CTASection = () => {
           </h2>
 
           {/* Description */}
-          <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl mx-auto mb-10 leading-relaxed">
-            Clique no botão abaixo e descubra como a <strong className="text-primary-foreground">Solluta</strong> pode limpar seu nome e abrir as portas para um futuro com crédito.
+          <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-10 leading-relaxed">
+            Clique no botão abaixo e descubra como a <strong className="text-white">Solluta</strong> pode limpar seu nome e abrir as portas para um futuro com crédito.
           </p>
 
           {/* Benefits */}
@@ -57,7 +46,7 @@ const CTASection = () => {
             {benefits.map((benefit, index) => (
               <div 
                 key={index}
-                className="flex items-center gap-2 text-primary-foreground/90"
+                className="flex items-center gap-2 text-white/95"
               >
                 <benefit.icon className="w-5 h-5 text-accent" />
                 <span className="font-medium">{benefit.text}</span>
@@ -69,14 +58,14 @@ const CTASection = () => {
           <Button 
             variant="cta"
             onClick={handleWhatsAppClick}
-            className="group"
+            className="group shadow-xl hover:shadow-2xl transition-all duration-300 hover:scale-105 active:scale-95"
           >
             Quero Falar com um Especialista
-            <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
+            <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
           </Button>
 
           {/* Disclaimer */}
-          <p className="mt-8 text-sm text-primary-foreground/50">
+          <p className="mt-8 text-sm text-white/60">
             Atendimento disponível de segunda a sexta, das 10h às 16h
           </p>
         </div>

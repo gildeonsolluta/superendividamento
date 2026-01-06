@@ -32,8 +32,8 @@ const Header = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-background/95 backdrop-blur-md shadow-md"
-          : "bg-transparent"
+          ? "bg-primary/85 dark:bg-primary/70 backdrop-blur-md shadow-md border-b border-primary/20 dark:border-primary/40"
+          : "bg-primary/80 dark:bg-primary/60 backdrop-blur-sm"
       }`}
     >
       <div className="container mx-auto px-4 py-4">
@@ -45,19 +45,19 @@ const Header = () => {
           <nav className="hidden md:flex items-center gap-8">
             <button
               onClick={() => scrollToSection("servicos")}
-              className="text-foreground hover:text-accent transition-colors font-medium"
+              className="text-primary-foreground hover:text-accent transition-colors font-medium"
             >
               Nossos Benefícios
             </button>
             <button
               onClick={() => scrollToSection("como-funciona")}
-              className="text-foreground hover:text-accent transition-colors font-medium"
+              className="text-primary-foreground hover:text-accent transition-colors font-medium"
             >
               Como Funciona
             </button>
             <button
               onClick={() => scrollToSection("contato")}
-              className="text-foreground hover:text-accent transition-colors font-medium"
+              className="text-primary-foreground hover:text-accent transition-colors font-medium"
             >
               Contato
             </button>

@@ -109,9 +109,9 @@ export function CalculatorSection() {
         <div className="max-w-4xl mx-auto">
           {/* Header */}
           <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 bg-primary/10 backdrop-blur-sm border border-primary/30 rounded-full px-4 py-2 mb-6">
-              <Calculator className="w-5 h-5 text-primary" />
-              <span className="text-sm font-medium text-primary">
+            <div className="inline-flex items-center gap-2 bg-accent/20 backdrop-blur-sm border border-accent/40 rounded-full px-4 py-2 mb-6 shadow-sm">
+              <Calculator className="w-5 h-5 text-accent" />
+              <span className="text-sm font-semibold text-foreground">
                 Calculadora de Superendividamento
               </span>
             </div>

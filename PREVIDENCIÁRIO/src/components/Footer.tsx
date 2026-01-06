@@ -40,7 +40,7 @@ const Footer = () => {
             <h3 className="font-bold text-lg mb-4">Contato</h3>
             <ul className="space-y-2 text-primary-foreground/80">
               <li>WhatsApp: (21) 99124-9699</li>
-              <li>Email: atendimentosolluta@gmail.com</li>
+              <li>Email: sollutasolucoesfinanceiras@gmail.com</li>
               <li>Horário: Seg-Sex, 10h às 16h</li>
             </ul>
           </div>

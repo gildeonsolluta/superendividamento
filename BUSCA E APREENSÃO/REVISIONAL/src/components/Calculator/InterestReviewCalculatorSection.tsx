@@ -592,7 +592,7 @@ export function InterestReviewCalculatorSection() {
           <div className="mt-8 p-4 rounded-lg bg-primary/5 border border-primary/20">
             <p className="text-sm text-muted-foreground text-center">
               <strong className="text-foreground">Importante:</strong> Esta análise é uma estimativa baseada nas informações fornecidas. 
-              Os valores finais podem variar conforme a análise jurídica completa do seu caso. 
+              Os valores finais podem variar conforme a análise completa do seu caso. 
               Entre em contato conosco para uma avaliação personalizada e detalhada.
             </p>
           </div>

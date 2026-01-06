@@ -30,22 +30,26 @@ const Services = () => {
   ];
 
   return (
-    <section id="servicos" className="py-24 bg-muted/30">
-      <div className="container mx-auto px-4">
+    <section id="servicos" className="py-24 md:py-32 bg-muted/30 relative overflow-hidden">
+      {/* Background decorations */}
+      <div className="absolute top-0 right-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl" />
+      <div className="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
+      
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="text-center mb-16 animate-fade-in">
-          <h2 className="text-4xl md:text-5xl font-bold text-primary mb-4">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary mb-4 text-balance">
             Seu Direito em Nossas Mãos: Nossos Principais Benefícios
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 max-w-7xl mx-auto">
           {services.map((service, index) => {
             const Icon = service.icon;
             const isHighlight = 'highlight' in service && service.highlight;
             return (
               <div
                 key={index}
-                className={`bg-card rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group animate-slide-up border ${
+                className={`bg-card rounded-xl p-6 md:p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group animate-fade-in border ${
                   isHighlight 
                     ? "border-accent ring-2 ring-accent/20" 
                     : "border-border/50"
@@ -57,7 +61,7 @@ const Services = () => {
                     Foco Principal
                   </span>
                 )}
-                <div className={`${isHighlight ? "bg-accent/20" : "bg-accent/10"} w-16 h-16 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent/20 transition-colors`}>
+                <div className={`${isHighlight ? "bg-accent/20" : "bg-accent/10"} w-16 h-16 rounded-lg flex items-center justify-center mb-6 group-hover:bg-accent/20 group-hover:scale-110 transition-all duration-300`}>
                   <Icon className="w-8 h-8 text-accent" />
                 </div>
                 <h3 className="text-xl font-bold text-primary mb-3">

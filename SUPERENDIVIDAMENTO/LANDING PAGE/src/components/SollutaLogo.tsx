@@ -8,7 +8,7 @@ const SollutaLogo = ({ className = "" }: { className?: string }) => {
         alt="Solluta Logo" 
         className="w-10 h-10 object-contain"
       />
-      <span className="text-2xl font-bold text-primary tracking-tight">
+      <span className="text-2xl font-bold text-primary-foreground tracking-tight">
         Solluta
       </span>
     </div>

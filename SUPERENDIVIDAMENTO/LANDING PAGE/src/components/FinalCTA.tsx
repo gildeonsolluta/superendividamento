@@ -38,7 +38,7 @@ const FinalCTA = () => {
 
           <p className="text-lg text-primary-foreground/80 mb-8 max-w-2xl mx-auto">
             A Lei 14.181 foi feita para proteger você. Não confie em promessas
-            vazias. Nossa equipe tem o conhecimento jurídico necessário para
+            vazias. Nossa equipe tem o conhecimento necessário para
             aplicar essa lei em seu favor, garantindo que o recomeço seja
             definitivo.{" "}
             <strong className="text-accent">
@@ -54,7 +54,7 @@ const FinalCTA = () => {
             </div>
             <div className="flex items-center gap-2 text-primary-foreground/70">
               <Award className="w-5 h-5 text-accent" />
-              <span className="text-sm">+5.000 Clientes Atendidos</span>
+              <span className="text-sm">+2.000 Clientes Atendidos</span>
             </div>
           </div>
 

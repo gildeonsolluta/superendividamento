@@ -179,16 +179,16 @@ const LeadForm = () => {
         <div className="max-w-xl mx-auto">
           {/* Section Header */}
           <div className="text-center mb-10">
-            <div className="inline-flex items-center gap-2 bg-accent/10 dark:bg-accent/20 rounded-full px-4 py-2 mb-4">
+            <div className="inline-flex items-center gap-2 bg-accent/20 dark:bg-accent/30 backdrop-blur-sm border border-accent/40 dark:border-accent/50 rounded-full px-4 py-2 mb-4 shadow-sm">
               <Calculator className="w-5 h-5 text-accent" />
-              <span className="text-sm font-medium text-secondary dark:text-accent">
+              <span className="text-sm font-semibold text-foreground">
                 Calculadora Gratuita
               </span>
             </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-primary dark:text-accent mb-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               Descubra Quanto Você Pode Economizar e Recomeçar!
             </h2>
-            <p className="text-muted-foreground dark:text-foreground/80">
+            <p className="text-muted-foreground dark:text-foreground/90 leading-relaxed">
               Preencha o formulário abaixo para acessar a Calculadora de Alívio
               de Dívidas Solluta. Suas informações nos ajudarão a entender seu
               caso e garantir um atendimento prioritário e{" "}

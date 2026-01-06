@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&display=swap');
 
 @layer base {
   :root {
@@ -15,17 +15,17 @@
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 0%;
 
-    --primary: 214 59% 25%;
+    --primary: 214 60% 24%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 214 47% 38%;
+    --secondary: 214 49% 37%;
     --secondary-foreground: 0 0% 100%;
 
-    --accent: 214 46% 56%;
+    --accent: 214 48% 54%;
     --accent-foreground: 0 0% 100%;
 
-    --muted: 214 20% 96%;
-    --muted-foreground: 214 20% 40%;
+    --muted: 214 20% 97%;
+    --muted-foreground: 214 25% 38%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
@@ -35,6 +35,10 @@
     --ring: 214 59% 25%;
 
     --radius: 0.75rem;
+
+    /* Typography */
+    --font-display: 'Sora', sans-serif;
+    --font-body: 'Inter', sans-serif;
 
     /* Custom Solluta tokens */
     --solluta-dark: 214 59% 25%;
@@ -69,23 +73,23 @@
   }
 
   .dark {
-    --background: 214 50% 8%;
-    --foreground: 210 20% 98%;
-    --card: 214 50% 12%;
-    --card-foreground: 210 20% 98%;
-    --popover: 214 50% 12%;
-    --popover-foreground: 210 20% 98%;
-    --primary: 214 46% 56%;
-    --primary-foreground: 210 20% 98%;
-    --secondary: 214 47% 30%;
-    --secondary-foreground: 210 20% 98%;
-    --accent: 214 55% 60%;
+    --background: 214 50% 9%;
+    --foreground: 210 15% 96%;
+    --card: 214 50% 13%;
+    --card-foreground: 210 15% 96%;
+    --popover: 214 50% 13%;
+    --popover-foreground: 210 15% 96%;
+    --primary: 214 48% 58%;
+    --primary-foreground: 210 15% 96%;
+    --secondary: 214 49% 32%;
+    --secondary-foreground: 210 15% 96%;
+    --accent: 214 55% 62%;
     --accent-foreground: 214 50% 8%;
-    --muted: 214 30% 18%;
-    --muted-foreground: 214 15% 65%;
-    --border: 214 30% 22%;
-    --input: 214 30% 18%;
-    --ring: 214 46% 56%;
+    --muted: 214 30% 20%;
+    --muted-foreground: 214 15% 68%;
+    --border: 214 30% 25%;
+    --input: 214 30% 20%;
+    --ring: 214 48% 58%;
 
     /* Dark mode gradients */
     --gradient-hero: linear-gradient(135deg, hsl(214 50% 12%) 0%, hsl(214 47% 20%) 100%);
@@ -110,12 +114,11 @@
   }
 
   body {
-    @apply bg-background text-foreground font-sans antialiased;
-    font-family: 'Inter', sans-serif;
+    @apply bg-background text-foreground font-body antialiased;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Montserrat', sans-serif;
+    @apply font-display;
   }
 }
 
@@ -154,40 +157,62 @@
 
 @layer utilities {
   .animate-float {
-    animation: float 3s ease-in-out infinite;
+    animation: float 5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
   }
 
   .animate-pulse-soft {
-    animation: pulse-soft 2s ease-in-out infinite;
+    animation: pulse-soft 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
   }
 
   .animate-shake {
-    animation: shake 0.5s ease-in-out;
+    animation: shake 0.5s cubic-bezier(0.4, 0, 0.6, 1);
   }
 
   @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
+    0%, 100% { 
+      transform: translateY(0); 
+    }
+    50% { 
+      transform: translateY(-10px); 
+    }
   }
 
   @keyframes pulse-soft {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.9; transform: scale(1.02); }
+    0%, 100% { 
+      opacity: 1; 
+      transform: scale(1); 
+    }
+    50% { 
+      opacity: 0.88; 
+      transform: scale(1.01); 
+    }
   }
 
   @keyframes shake {
-    0%, 100% { transform: translateX(0); }
-    25% { transform: translateX(-5px); }
-    75% { transform: translateX(5px); }
+    0%, 100% { 
+      transform: translateX(0); 
+    }
+    25% { 
+      transform: translateX(-4px); 
+    }
+    75% { 
+      transform: translateX(4px); 
+    }
   }
 
   @keyframes slide-up {
-    from { opacity: 0; transform: translateY(20px); }
-    to { opacity: 1; transform: translateY(0); }
+    from { 
+      opacity: 0; 
+      transform: translateY(20px); 
+    }
+    to { 
+      opacity: 1; 
+      transform: translateY(0); 
+    }
   }
 
   .animate-slide-up {
-    animation: slide-up 0.6s ease-out forwards;
+    animation: slide-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   }
 
   .animation-delay-100 { animation-delay: 100ms; }
@@ -207,7 +232,20 @@
   }
 
   .animate-scale-in {
-    animation: scaleIn 0.3s ease-out forwards;
+    animation: scaleIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
   }
 }
 
